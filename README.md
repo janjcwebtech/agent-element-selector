@@ -2,8 +2,8 @@
 
 Chrome extension for pointing an AI agent at elements on a page.
 
-> **2.0.0-rc.1, release candidate.** This branch (`v2-rc`) is being tested before it ships as 2.x;
-> `main` holds 1.4.3. What changed: [CHANGELOG.md](CHANGELOG.md).
+> **2.0.0-rc.1, release candidate.** Being tested before it ships as 2.x; the last stable release
+> is 1.4.3. What changed: [CHANGELOG.md](CHANGELOG.md).
 
 - **Click the extension icon.** A toolbar docks on the page, laid out like the Claude artifact view:
   use the page, select elements, retype text in place, pin comments, try design-token values.
@@ -18,11 +18,7 @@ References copy identity and location. **Not inner HTML, not computed CSS, not t
 agent reads styles and copy from your source, and a dump of them only contradicts it. The one
 exception is what you changed yourself: the before/after of retyped text and of design tokens.
 
-## Video
-
-[![Agent Element Selector on YouTube](https://img.youtube.com/vi/wGdaVnsbLls/maxresdefault.jpg)](https://www.youtube.com/watch?v=wGdaVnsbLls)
-
-## Video
+## Watch a video walkthrough:
 
 [![Agent Element Selector on YouTube](https://img.youtube.com/vi/wGdaVnsbLls/maxresdefault.jpg)](https://www.youtube.com/watch?v=wGdaVnsbLls)
 
