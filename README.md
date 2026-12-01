@@ -2,9 +2,6 @@
 
 Chrome extension for pointing an AI agent at elements on a page.
 
-> **2.0.0-rc.1, release candidate.** Being tested before it ships as 2.x; the last stable release
-> is 1.4.3. What changed: [CHANGELOG.md](CHANGELOG.md).
-
 - **Click the extension icon.** A toolbar docks on the page, laid out like the Claude artifact view:
   use the page, select elements, retype text in place, pin comments, try design-token values.
   **Copy prompt** puts every change into one prompt for your agent. Good for final touches.

@@ -3,9 +3,7 @@
 - Newest first. Versions follow `manifest.json`.
 - A release candidate keeps a numeric `version` and carries its label in `version_name`.
 
-## 2.0.0-rc.1 — 2026-11-11 (release candidate, branch `v2-rc`)
-
-Not released. Being tested and adjusted before it ships as 2.x.
+## 2.0.0 — 2026-12-01
 
 ### Added
 

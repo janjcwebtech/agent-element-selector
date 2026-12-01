@@ -2,7 +2,6 @@
   "manifest_version": 3,
   "name": "Agent Element Selector",
   "version": "2.0.0",
-  "version_name": "2.0.0-rc.1",
   "description": "Point an AI agent at page elements: select them, edit text, pin comments and copy it all as one prompt, from a toolbar on the page.",
   "icons": {
     "16": "icons/icon-16.png",
