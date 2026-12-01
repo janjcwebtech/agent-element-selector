@@ -14,6 +14,10 @@ References copy identity and location. **Not inner HTML, not computed CSS, not t
 agent reads styles and copy from your source, and a dump of them only contradicts it. Edit mode is the
 one exception: it copies the before/after of text you changed yourself.
 
+## Video
+
+[![Agent Element Selector on YouTube](https://img.youtube.com/vi/wGdaVnsbLls/maxresdefault.jpg)](https://www.youtube.com/watch?v=wGdaVnsbLls)
+
 ## Install
 
 `chrome://extensions` → **Developer mode** on → **Load unpacked** → pick this folder → reload open tabs.
